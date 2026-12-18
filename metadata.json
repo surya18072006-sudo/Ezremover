@@ -1,0 +1,6 @@
+{
+  "name": "EZ Remove — Batch Photo Studio",
+  "description": "Precision AI-guided background removal, edge matting, studio backdrop compositing, and batch photo export studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
